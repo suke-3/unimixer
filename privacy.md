@@ -40,8 +40,8 @@ UniMixer（以下「本アプリ」）は、Windows パソコンの音声の入�
 
 ## 7. お問い合わせ
 
-提供者：すけラボ
-メール：sk3live@gmail.com
+- 提供者：すけラボ
+- メール：sk3live@gmail.com
 
 ---
 

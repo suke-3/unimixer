@@ -12,6 +12,6 @@ Microsoft Store で無料配布予定です。
 ## サポート
 - お問い合わせ：sk3live@gmail.com
 - [プライバシーポリシー](privacy.html)
-- 開発を応援する：[すけさんの配信ページ（Twitch）](https://www.twitch.tv/su_ke_3/about)
+- 開発を応援する：[すけさんの配信ページ（Twitch）](https://www.twitch.tv/sk3_jp/about)
 
 © 2026 すけラボ
